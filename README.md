@@ -1,4 +1,4 @@
-# CaSSIS Stereo DTMs of Mars
+# Catalog of CaSSIS Stereo DTMs of Mars
 
 <p align="center">
   <img src="img/cassis_dtm_3d.png" alt="Perspective view of a CaSSIS digital terrain model draped with its colour orthomosaic" width="100%">
